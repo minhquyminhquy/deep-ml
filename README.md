@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**27** solved · 12 problems · 0 labs · 14 math · 1 intuition
+**28** solved · 12 problems · 0 labs · 14 math · 2 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -48,6 +48,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
+| [How many heads?](https://www.deep-ml.com/intuition/how-many-heads) | easy | 2026-12-04 | [solution](intuition/how-many-heads-how-many-heads) |
 | [Switch or stay?](https://www.deep-ml.com/intuition/switch-or-stay) | easy | 2026-12-04 | [solution](intuition/switch-or-stay-switch-or-stay) |
 
 ---
