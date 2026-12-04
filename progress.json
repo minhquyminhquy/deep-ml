@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-18T14:21:50.757Z",
+  "generated_at": "2026-12-04T19:11:16.665Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -310,6 +310,19 @@
       "path": "math/0014-orthogonality-and-projections",
       "first_solved_at": "2026-11-18T14:21:49.937Z",
       "last_pushed_at": "2026-11-18T14:21:49.937Z"
+    },
+    "intuition:switch-or-stay": {
+      "kind": "intuition",
+      "id": "switch-or-stay",
+      "title": "Switch or stay?",
+      "difficulty": "easy",
+      "category": "Counting chances",
+      "url": "https://www.deep-ml.com/intuition/switch-or-stay",
+      "path": "intuition/switch-or-stay-switch-or-stay",
+      "first_solved_at": "2026-12-04T19:11:15.890Z",
+      "last_pushed_at": "2026-12-04T19:11:15.890Z",
+      "language": "python",
+      "lines": 10
     }
   }
 }
